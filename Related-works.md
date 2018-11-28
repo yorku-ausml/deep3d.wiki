@@ -1,7 +1,9 @@
-## Interesting Papers
+## Interesting Works
 * [Scan2Mesh: From Unstructured Range Scans to 3D Meshes](https://www.groundai.com/project/scan2mesh-from-unstructured-range-scans-to-3d-meshes/)
 
 * [Adversarial Autoencoders for Generating 3D Point Clouds](https://arxiv.org/pdf/1811.07605.pdf)
+
+* [Zurich City released 50K building models (LoD 2)](https://data.stadt-zuerich.ch/dataset/geo_3d_dachmodell_lod2)
 <br/>
 
 ## 3D Segmentation (Point cloud segmentation)
