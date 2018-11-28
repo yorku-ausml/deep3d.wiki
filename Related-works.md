@@ -1,3 +1,7 @@
+## Interesting Papers
+* [Scan2Mesh: From Unstructured Range Scans to 3D Meshes](https://www.groundai.com/project/scan2mesh-from-unstructured-range-scans-to-3d-meshes/)
+
+
 ## 3D Segmentation (Point cloud segmentation)
 
 * **[Semantic3D.net: A new large-scale point cloud classification benchmark](https://arxiv.org/abs/1704.03847)**, T. Hackel et al., 2017
