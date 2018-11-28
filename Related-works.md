@@ -1,6 +1,8 @@
 ## Interesting Papers
 * [Scan2Mesh: From Unstructured Range Scans to 3D Meshes](https://www.groundai.com/project/scan2mesh-from-unstructured-range-scans-to-3d-meshes/)
 
+* [Adversarial Autoencoders for Generating 3D Point Clouds](https://arxiv.org/pdf/1811.07605.pdf)
+<br/>
 
 ## 3D Segmentation (Point cloud segmentation)
 
